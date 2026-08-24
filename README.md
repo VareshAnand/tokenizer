@@ -20,7 +20,7 @@ Regex pre-tokenization — Before BPE is applied, text is split into larger chun
 
 Usage
 
-git clone <your-repo-url>
+git clone <https://github.com/VareshAnand/tokenizer>
 cd <tokenizer>
 jupyter notebook tokenizer.ipynb
 
